@@ -1,0 +1,32 @@
+{
+  "verifiedAt": "2026-12-12T10:17:34.074Z",
+  "url": "https://2024cs37-bari.github.io/frontend-repair-lab/",
+  "browser": "156.0.8078.4",
+  "passed": true,
+  "checks": [
+    "HTTP 200 and correct page title",
+    "Current two-business-day offer copy",
+    "After fits 320, 390, 768, and 1440px",
+    "Before reproduces mobile overflow",
+    "Keyboard menu opens and Escape restores focus",
+    "Empty form errors and first-error focus",
+    "Malformed email rejected",
+    "Valid details show explicit local-only result",
+    "Stylesheet and script both HTTP 200",
+    "No JavaScript page errors"
+  ],
+  "responses": [
+    {
+      "url": "https://2024cs37-bari.github.io/frontend-repair-lab/",
+      "status": 200
+    },
+    {
+      "url": "https://2024cs37-bari.github.io/frontend-repair-lab/app.js",
+      "status": 200
+    },
+    {
+      "url": "https://2024cs37-bari.github.io/frontend-repair-lab/styles.css",
+      "status": 200
+    }
+  ]
+}

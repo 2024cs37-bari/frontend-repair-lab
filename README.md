@@ -2,6 +2,8 @@
 
 An original, fictional interface demonstrating three actual frontend defects and their repairs. This is a proof sample, not a case study or a client project. No performance, conversion, or revenue improvements are claimed.
 
+[Try the live demonstration](https://2024cs37-bari.github.io/frontend-repair-lab/).
+
 ## Open
 
 Open `index.html` directly in a browser, or run a free local static server from the repository directory:
@@ -35,3 +37,5 @@ PLAYWRIGHT_MODULE=/absolute/path/to/playwright/index.js node verify.cjs
 The script starts and closes a temporary loopback-only static server itself. If the installed Playwright version has no matching browser binary, set `CHROMIUM_EXECUTABLE` to an existing Chromium executable.
 
 Verified on 2026-12-12 in Chromium 156.0.8078.4: all 15 checks passed, including 320px, 390px, 768px, and 1440px layouts. Screenshots and exact results are in `evidence/`. Firefox, Safari, screen readers, and a full WCAG audit were not run.
+
+The public GitHub Pages version was also checked in Chromium on 2026-12-12. The page, stylesheet, and script returned HTTP 200; mobile layout, keyboard interactions, and local validation worked. See `evidence/live-verification.json` for the tested URL and results.
