@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A fictional, interactive demonstration of three frontend repairs: mobile layout, keyboard navigation, and form validation.">
+  <title>Frontend repair lab — a working proof sample</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="mode-after">
+  <a class="skip-link" href="#demo">Skip to interactive demo</a>
+  <header class="lab-header wrap">
+    <a class="lab-brand" href="#"><span class="brand-symbol" aria-hidden="true">↗</span> Frontend repair lab</a>
+    <span class="edition">WORKING SAMPLE / 001</span>
+  </header>
+
+  <main>
+    <section class="intro wrap" aria-labelledby="intro-title">
+      <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> FICTIONAL PRODUCT. REAL INTERACTIONS.</p>
+      <div class="intro-grid">
+        <h1 id="intro-title">Small fixes.<br>A smoother<br><span>first impression.</span></h1>
+        <div class="intro-copy">
+          <p>Three everyday interface bugs, repaired in one focused sample. Switch versions, resize your browser, and try the menu and form yourself.</p>
+          <div class="change-index" aria-label="Repairs demonstrated">
+            <p><span>01</span> A layout that fits a phone</p>
+            <p><span>02</span> A menu you can use with a keyboard</p>
+            <p><span>03</span> Form errors that tell you what to fix</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab wrap" id="demo" aria-labelledby="demo-title">
+      <div class="lab-toolbar">
+        <div><h2 id="demo-title">Try the repair</h2><p>Same fictional product. Two interface states.</p></div>
+        <div class="version-switch" role="group" aria-label="Demo version">
+          <button id="before-switch" type="button" aria-pressed="false">Before <span aria-hidden="true">↙</span></button>
+          <button id="after-switch" type="button" aria-pressed="true">After <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <p class="mode-note" id="mode-note" role="status">After: responsive layout, keyboard menu, and local form validation are enabled.</p>
+      <div class="browser-frame">
+        <div class="browser-chrome" aria-hidden="true"><span class="window-dots"><i></i><i></i><i></i></span><span>relaydesk.example / plans</span><span>◇</span></div>
+        <div class="preview-inner">
+          <header class="product-header">
+            <a href="#product-title" class="product-logo"><span aria-hidden="true">▧</span> relaydesk<span class="logo-period">.</span></a>
+            <div class="menu-wrap">
+              <button class="menu-trigger" id="after-menu" type="button" aria-expanded="false" aria-controls="product-nav">Explore <span aria-hidden="true">⌄</span></button>
+              <div class="menu-trigger" id="before-menu" hidden>Explore <span aria-hidden="true">⌄</span></div>
+              <nav class="product-nav" id="product-nav" aria-label="Fictional product navigation" hidden>
+                <a href="#plans">Plans</a>
+                <a href="#contact">Contact</a>
+              </nav>
+            </div>
+          </header>
+          <div class="product-content">
+            <div class="product-heading">
+              <p class="product-eyebrow">A LITTLE LESS ADMIN</p>
+              <h3 id="product-title">Room for your<br>next good idea.</h3>
+              <p>A fictional shared workspace for small creative teams. Pick a plan and keep your projects moving.</p>
+            </div>
+            <div class="product-grid">
+              <section class="plan-card" id="plans" aria-labelledby="plan-title">
+                <div class="plan-topline"><span class="plan-mark" aria-hidden="true">✳</span><span class="pill">FOR SMALL TEAMS</span></div>
+                <h4 id="plan-title">Team</h4>
+                <p class="plan-description">Your projects, comfortably in one place.</p>
+                <p class="price">$24<span>/ month</span></p>
+                <ul class="features"><li>One shared workspace</li><li>Up to five teammates</li><li>Project notes and checklists</li></ul>
+                <a class="plan-link" href="#contact">Ask about this plan <span aria-hidden="true">↗</span></a>
+                <p class="fine-print">Illustrative pricing. No product is for sale.</p>
+              </section>
+              <section class="contact-card" id="contact" aria-labelledby="contact-title">
+                <p class="card-kicker">LET’S TALK</p>
+                <h4 id="contact-title">Make a little space.</h4>
+                <p class="contact-intro">Try this form with an empty name or an invalid email to see the difference.</p>
+                <form id="contact-form" novalidate>
+                  <div class="field"><label for="name">Your name <span>(required)</span></label><input id="name" name="name" autocomplete="name" aria-describedby="name-error" placeholder="Alex Morgan"><p class="field-error" id="name-error" hidden></p></div>
+                  <div class="field"><label for="email">Email address <span>(required)</span></label><input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-error" placeholder="alex@example.com"><p class="field-error" id="email-error" hidden></p></div>
+                  <button class="submit-button" type="submit">Check these details <span aria-hidden="true">↗</span></button>
+                  <p class="form-result" id="form-result" role="status"></p>
+                  <p class="form-disclosure">Local demo only. Nothing is sent or saved.</p>
+                </form>
+              </section>
+            </div>
+            <footer class="product-footer"><span>relaydesk. / Fictional interface</span><span>Made for this demonstration</span></footer>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes wrap" aria-labelledby="notes-title">
+      <div class="notes-intro"><p class="eyebrow">WHAT CHANGED</p><h2 id="notes-title">A small scope.<br>Visible proof.</h2><p>This sample was created for the demonstration. It is not client work, and it makes no speed, revenue, or conversion claims.</p></div>
+      <div class="repair-notes">
+        <article><span class="note-number">01 / LAYOUT</span><h3>Fits the available space</h3><p>Before, a fixed minimum width pushes the page beyond a narrow screen. After, flexible columns stack without horizontal page scrolling.</p></article>
+        <article><span class="note-number">02 / KEYBOARD</span><h3>More than a clickable label</h3><p>Before, the menu only responds to a pointer. After, a real button supports Enter and Space; Escape closes the panel and returns focus.</p></article>
+        <article><span class="note-number">03 / INPUT</span><h3>Errors with a next step</h3><p>Before, empty and malformed values pass unchecked. After, each field explains its error and focus moves to the first issue. These checks run only in your browser.</p></article>
+      </div>
+    </section>
+
+    <section class="offer wrap" aria-labelledby="offer-title">
+      <div><p class="eyebrow">AN EXAMPLE ENGAGEMENT</p><h2 id="offer-title">One page. Up to three<br>agreed interface fixes.</h2><p>Proposed fixed price: <strong>US $350</strong>. Target delivery: <strong>two business days after scope and access are confirmed</strong>.</p></div>
+      <p class="offer-detail">A focused frontend repair, with code changes and a before/after checklist. The final scope and timing are agreed before work starts. Backend changes, new features, hosting, and paid tools are outside this example.</p>
+    </section>
+  </main>
+  <footer class="lab-footer wrap"><span>Frontend repair lab</span><span>Original demonstration · No external requests</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

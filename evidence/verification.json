@@ -1,0 +1,94 @@
+{
+  "verifiedAt": "2026-12-12T10:12:31.658Z",
+  "browser": "156.0.8078.4",
+  "checks": [
+    {
+      "name": "After fits 320px viewport",
+      "passed": true,
+      "detail": {
+        "viewport": 320,
+        "content": 320
+      }
+    },
+    {
+      "name": "After fits 390px viewport",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "After fits 768px viewport",
+      "passed": true,
+      "detail": {
+        "viewport": 768,
+        "content": 768
+      }
+    },
+    {
+      "name": "After fits 1440px viewport",
+      "passed": true,
+      "detail": {
+        "viewport": 1440,
+        "content": 1440
+      }
+    },
+    {
+      "name": "Before reproduces horizontal overflow on a phone",
+      "passed": true,
+      "detail": {
+        "viewport": 390,
+        "content": 777
+      }
+    },
+    {
+      "name": "Before Explore cannot be reached with Tab",
+      "passed": true,
+      "detail": "Focus goes directly from the product logo to the plan link."
+    },
+    {
+      "name": "Before accepts blank name and invalid email without validation",
+      "passed": true,
+      "detail": "The result explicitly describes unchecked local acceptance."
+    },
+    {
+      "name": "After supports Tab, Enter, Escape, and focus restoration",
+      "passed": true,
+      "detail": "Explore opens with Enter; Plans receives Tab focus; Escape closes and restores Explore focus."
+    },
+    {
+      "name": "After supports Space and closes when focus leaves the menu",
+      "passed": true,
+      "detail": "No keyboard focus trap."
+    },
+    {
+      "name": "After closes menu on an outside click",
+      "passed": true
+    },
+    {
+      "name": "After validates empty required fields and focuses the first error",
+      "passed": true
+    },
+    {
+      "name": "After identifies malformed email and clears corrected name error",
+      "passed": true
+    },
+    {
+      "name": "After accepts valid input with an explicit local-only result",
+      "passed": true
+    },
+    {
+      "name": "Page does not retain demo input after reload",
+      "passed": true
+    },
+    {
+      "name": "No external HTTP requests or JavaScript page errors",
+      "passed": true,
+      "detail": {
+        "unexpectedRequests": [],
+        "pageErrors": []
+      }
+    }
+  ]
+}
